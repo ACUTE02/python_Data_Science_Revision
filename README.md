@@ -272,7 +272,7 @@ df.iloc[0:2, 1:3]
 Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/python-data-science-revision.git
+git clone https://github.com/ACUTE02/python-data-science-revision.git
 ```
 
 Move into the project directory:
